@@ -64,6 +64,13 @@ You need a Mac with an Apple chip (M1 or newer) and macOS 13 or newer. V AI is a
 
 V Studio is signed and checked by Apple. It looks for new versions about once a day and asks you to restart when one is ready.
 
+## Help make it better
+
+- [**Share your best setup**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/show-and-tell): your model, your settings and how well it works.
+- [**Ask for a change**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/ideas), or vote for an idea you like.
+- [**Tell us about a bug**](https://github.com/VikramjitSarkar/vstudio/issues/new/choose).
+- [**Ask a question**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/q-a).
+
 ## Watch AI run at home
 
 On YouTube, Vikramjit tests AI on normal computers and shows what works and what does not.

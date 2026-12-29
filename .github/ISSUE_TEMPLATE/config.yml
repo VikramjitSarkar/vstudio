@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Share your best setup
+    url: https://github.com/VikramjitSarkar/vstudio/discussions/categories/show-and-tell
+    about: Your model, your settings and how well it works
+  - name: Ask for a change or a new feature
+    url: https://github.com/VikramjitSarkar/vstudio/discussions/categories/ideas
+    about: Tell us what V Studio should do next, and vote for ideas you like
+  - name: Ask a question
+    url: https://github.com/VikramjitSarkar/vstudio/discussions/categories/q-a
+    about: Help with installing, models and settings

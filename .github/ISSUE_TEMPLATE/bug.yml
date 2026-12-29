@@ -1,0 +1,46 @@
+name: Something is broken
+description: Tell us what went wrong in V Studio
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. Short answers are fine.
+        This page is public, so please remove names, passwords, keys and private file paths from pictures and text.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: I asked for a small game. V Studio stopped after the first file.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open a new project
+        2. Pick a model
+        3. Ask for ...
+  - type: input
+    id: version
+    attributes:
+      label: V Studio version
+      placeholder: 3.2.0
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Your computer
+      placeholder: Which Mac, how much memory, which macOS
+  - type: input
+    id: model
+    attributes:
+      label: Which model were you using?
+      placeholder: V AI Lite, or any other model
+  - type: textarea
+    id: more
+    attributes:
+      label: Pictures or the error text
+      description: You can drag pictures in here. The engine log helps too.

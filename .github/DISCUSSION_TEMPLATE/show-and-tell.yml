@@ -1,0 +1,42 @@
+title: "My setup: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the setup that works best for you. Every computer is welcome, old or new. Fill in only what you know.
+        This page is public, so please leave out names, keys and private file paths.
+  - type: input
+    id: computer
+    attributes:
+      label: Your computer
+      placeholder: Mac or PC, chip or graphics card, how much memory
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and size
+      placeholder: V AI Lite 17.9 GB, or any other model
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your settings
+      description: From Model settings in V Studio. Skip the ones you did not change.
+      value: |
+        Context:
+        Thinking:
+        Conversation memory (KV cache):
+        Extra engine flags:
+        Anything else:
+  - type: input
+    id: speed
+    attributes:
+      label: Speed
+      placeholder: Tokens per second, if you know it
+  - type: textarea
+    id: result
+    attributes:
+      label: What is it good at, and what is it bad at?
+      description: Pictures of what you made are very welcome.
