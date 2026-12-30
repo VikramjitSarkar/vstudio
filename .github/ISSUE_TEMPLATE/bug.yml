@@ -26,14 +26,14 @@ body:
     id: version
     attributes:
       label: V Studio version
-      placeholder: 3.2.0
+      placeholder: 3.2.1
     validations:
       required: true
   - type: input
     id: computer
     attributes:
       label: Your computer
-      placeholder: Which Mac, how much memory, which macOS
+      placeholder: Mac or PC, chip or graphics card, how much memory, which macOS or Windows
   - type: input
     id: model
     attributes:

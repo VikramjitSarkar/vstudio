@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Mac.dmg"><img src="pictures/buttons/mac.png" height="60" alt="Download for Mac"></a>
+  <a href="https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Windows.exe"><img src="pictures/buttons/windows.png" height="60" alt="Download for Windows"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@ A website, a phone app, a game, a tool or a document. An AI that runs on your ow
 ![V Studio checks its own page and corrects a title that was too wide](pictures/at-work.png)
 
 - **Makes real things.** Websites, games, tools, Word, PDF, Excel and slides. Each project is a normal folder you own.
-- **Phone apps.** iPhone and Android apps, tried in the simulator or the emulator. V Studio helps to install what is missing.
+- **Phone apps.** iPhone and Android apps, tried in the simulator or the emulator. iPhone apps need a Mac. V Studio helps to install what is missing.
 - **Shows its work.** Live preview, and the AI checks what it made in a browser.
 - **Asks first.** Commands that install, delete or change something important wait for your yes.
 - **Servers, git, schedules.** Look after a server over SSH, save every change with undo, and run jobs at a set time.
@@ -60,9 +61,21 @@ V Studio also runs other open models (GGUF and MLX). It marks the best one for y
 2. Drag V Studio to Applications and open it.
 3. Read the short terms, let it pick an AI for your computer, and say what you want to make.
 
-You need a Mac with an Apple chip (M1 or newer) and macOS 13 or newer. V AI is a separate download of 15 GB or more, inside the app. If your computer needs a smaller AI, V Studio offers one. **Windows and Linux are coming.**
+You need a Mac with an Apple chip (M1 or newer) and macOS 13 or newer. The Mac app is signed and checked by Apple.
 
-V Studio is signed and checked by Apple. It looks for new versions about once a day and asks you to restart when one is ready.
+## Install on Windows
+
+1. [Download V Studio](https://github.com/VikramjitSarkar/vstudio/releases/latest/download/V-Studio-Windows.exe) and open the file.
+2. Windows may show "Windows protected your PC", because the installer is new and has no paid Windows certificate yet. Check that you got it from this page, then choose "More info" and "Run anyway".
+3. Read the short terms, let it pick an AI for your computer, and say what you want to make.
+
+You need Windows 11, 64-bit. Windows 10 is not tested yet. This is the first Windows version, so please [tell us](https://github.com/VikramjitSarkar/vstudio/issues/new/choose) if something is not right.
+
+## Good to know
+
+- V AI is a separate download of 15 GB or more, inside the app. If your computer needs a smaller AI, V Studio offers one.
+- V Studio looks for new versions about once a day and asks you to restart when one is ready.
+- Linux is coming.
 
 ## Help make it better
 
