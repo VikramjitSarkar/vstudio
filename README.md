@@ -79,10 +79,13 @@ You need Windows 11, 64-bit. Windows 10 is not tested yet. This is the first Win
 
 ## Help make it better
 
+V Studio sends us no reports, so we only know what you tell us.
+
+- [**Report a bug**](https://github.com/VikramjitSarkar/vstudio/issues/new?template=bug.yml): a short form, about two minutes.
+- [**Suggest something**](https://github.com/VikramjitSarkar/vstudio/discussions/2), or vote for an idea you like.
+- [**Chat on Discord**](https://discord.gg/C2HHMeweh9): look for the V Studio channels.
+- [**Ask a question**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/q-a) about installing, models or settings.
 - [**Share your best setup**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/show-and-tell): your model, your settings and how well it works.
-- [**Ask for a change**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/ideas), or vote for an idea you like.
-- [**Tell us about a bug**](https://github.com/VikramjitSarkar/vstudio/issues/new/choose).
-- [**Ask a question**](https://github.com/VikramjitSarkar/vstudio/discussions/categories/q-a).
 
 ## Watch AI run at home
 

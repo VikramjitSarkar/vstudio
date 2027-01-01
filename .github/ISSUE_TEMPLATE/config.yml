@@ -9,3 +9,6 @@ contact_links:
   - name: Ask a question
     url: https://github.com/VikramjitSarkar/vstudio/discussions/categories/q-a
     about: Help with installing, models and settings
+  - name: Chat on Discord
+    url: https://discord.gg/C2HHMeweh9
+    about: Talk with Vikramjit and other people who use V Studio
